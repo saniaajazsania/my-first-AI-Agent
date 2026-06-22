@@ -53,7 +53,7 @@ pip install -r requirements.txt
 ```
 
 ### 4. Configure Your Gemini API Key
-1. Get a Gemini API key from [Google AI Studio](https://aistudio.google.com/).
+1. Get a Gemini API key from [Google AI Studio]
 2. Copy the `.env.example` file to create a new file named `.env`:
    - **Windows (PowerShell):**
      ```powershell
